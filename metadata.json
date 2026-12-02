@@ -1,0 +1,8 @@
+{
+  "name": "لعبة الجاسوس",
+  "description": "لعبة الجاسوس الجماعية للأصدقاء والعائلة بنظام تمرير الجهاز، فئات عربية متنوعة، مؤقت ذكي، وتصويت تفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

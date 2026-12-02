@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0B1220" />
+  <rect x="24" y="24" width="464" height="464" rx="80" fill="none" stroke="#FBBF24" stroke-opacity="0.28" stroke-width="6" />
+  <!-- Spy Hat Silhouette -->
+  <path d="M126 248c44 18 216 18 260 0 12-5 16 10 2 18-48 26-216 26-264 0-14-8-10-23 2-18z" fill="#FBBF24" />
+  <path d="M174 244l24-86c5-17 20-26 38-22l20 5 20-5c18-4 33 5 38 22l24 86c-54 12-110 12-164 0z" fill="#FBBF24" />
+  <!-- Keyhole Accent -->
+  <circle cx="256" cy="338" r="32" fill="#FBBF24" />
+  <path d="M242 356h28l8 54h-44l8-54z" fill="#FBBF24" />
+  <circle cx="256" cy="336" r="14" fill="#0B1220" />
+</svg>
